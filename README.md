@@ -1,7 +1,7 @@
 <!--
   GitHub Profile README
   Repository name must match your GitHub username: AlinaKlishyna
-  Place profile.gif in the assets/ folder (or update the image path below).
+  Place profile.gif in the this folder (or update the image path below).
 -->
 
 <div align="center">
@@ -29,7 +29,7 @@
 ---
 
 <div align="center">
-  <img align="right" width="260" src="./assets/profile.gif" alt="Girl programmer coding at her desk"/>
+  <img align="right" width="260" src="./profile.gif" alt="Girl programmer coding at her desk"/>
 </div>
 
 ### 👩‍💻 About Me
