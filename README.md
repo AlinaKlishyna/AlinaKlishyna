@@ -92,30 +92,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/AlinaKlishyna/MQTT-Study">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlinaKlishyna&repo=MQTT-Study&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="MQTT-Study repository card"/>
-</a>
-
-<a href="https://github.com/AlinaKlishyna/Go-Study">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlinaKlishyna&repo=Go-Study&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Go-Study repository card"/>
-</a>
-
-</div>
-
----
-
-### 🐍 Contribution Graph
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AlinaKlishyna/AlinaKlishyna/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
-</div>
-
----
-
 ### 🤝 Let's Connect!
 
 <div align="center">
