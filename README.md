@@ -1,16 +1,148 @@
-## Hi there 👋
+ <!--
+  GitHub Profile README
+  Owner: AlinaKlishyna
+  Style: Creative / Dark / Backend Developer
+  ВАЖНО: HTML-комментарии не отображаются на странице профиля.
+-->
+
+<div align="center">
+
+<!-- Animated typing header -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Alina+%F0%9F%91%8B;Backend+Developer+%7C+Go;Building+APIs+%26+IoT+Solutions;Turning+ideas+into+working+software" alt="Typing SVG" />
+</a>
+
+### Backend Developer | Go • GraphQL • PostgreSQL
+
+*Building reliable backend systems, APIs and integrations.*
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlinaKlishyna)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![Location](https://img.shields.io/badge/Location-Italy-8A2BE2?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+
+</div>
+
+---
+
+<img align="right" width="180" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding animation"/>
+
+### 👩‍💻 About Me
+
+- 🇺🇦 Software Developer from Ukraine, currently based in Italy.
+- ⚙️ Working primarily with **Go and backend development**.
+- 🔌 Interested in IoT, hardware integrations and distributed systems.
+- 🧩 Building APIs, working with databases and external services.
+- 🌱 Exploring React and TypeScript to expand my full-stack skills.
+- 🎯 Always learning, experimenting and building something new.
+
+<br clear="right"/>
+
+---
+
+### 🛠️ Tech Stack
+
+#### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,java,python,graphql" alt="Backend technologies"/>
+</p>
+
+#### Databases & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,docker,linux,git,bash" alt="Infrastructure technologies"/>
+</p>
+
+#### Frontend & Other Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css" alt="Frontend technologies"/>
+</p>
+
+#### IoT & Integrations
+
+<p>
+  <img src="https://img.shields.io/badge/Modbus-Industrial%20Communication-6C63FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/REST%20API-Integration-0EA5E9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NATS-Messaging-27AAE1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-IoT-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
+</p>
+
+---
+
+### 📊 GitHub Statistics
+
+<div align="center">
+
+<!-- GitHub general statistics -->
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=AlinaKlishyna&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="GitHub Stats"/>
+
+<!-- Most used programming languages -->
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlinaKlishyna&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" alt="Top Languages"/>
+
+<br/>
+
+<!-- Contribution streak -->
+<img src="https://streak-stats.demolab.com?user=AlinaKlishyna&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+### 🚀 Featured Projects
 
 <!--
-**AlinaKlishyna/AlinaKlishyna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  Замени ссылки и названия на свои реальные проекты.
+  Не оставляй демонстрационные карточки, если проекты ещё не опубликованы.
 -->
+
+<div align="center">
+
+<a href="https://github.com/AlinaKlishyna">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlinaKlishyna&repo=YOUR_PROJECT_NAME&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Featured project"/>
+</a>
+
+</div>
+
+---
+
+### 🐍 Contribution Graph
+
+<!--
+  Чтобы появилась змейка, сначала настрой GitHub Actions.
+  Инструкция находится ниже в моих пояснениях.
+-->
+
+<!--
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AlinaKlishyna/AlinaKlishyna/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+</p>
+-->
+
+---
+
+### 🤝 Let's Connect!
+
+<div align="center">
+
+**Interested in backend development, Go, IoT and interesting collaborations.**
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-me-181717?style=for-the-badge&logo=github)](https://github.com/AlinaKlishyna)
+
+<br/>
+
+*Building. Learning. Improving. One commit at a time.* 💜
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=AlinaKlishyna&style=flat-square&color=8B5CF6" alt="Profile views"/>
+
+</div>
