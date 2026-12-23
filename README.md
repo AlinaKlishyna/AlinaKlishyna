@@ -28,9 +28,21 @@
 
 ---
 
-<div align="center">
-  <img align="right" width="260" src="./profile.gif" alt="Girl programmer coding at her desk"/>
-</div>
+<!-- Programmer illustration with purple frame -->
+<table align="right">
+  <tr>
+    <td
+      bgcolor="#302747"
+      style="border: 2px solid #A78BFA; border-radius: 16px; padding: 8px;"
+    >
+      <img
+        width="400"
+        src="./profile.gif"
+        alt="Girl programmer coding at her desk"
+      />
+    </td>
+  </tr>
+</table>
 
 ### 👩‍💻 About Me
 
