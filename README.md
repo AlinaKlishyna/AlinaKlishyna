@@ -41,8 +41,6 @@
 - 🌱 Exploring React and TypeScript to expand my full-stack skills.
 - 🎯 Always learning, experimenting and building something new.
 
-<br clear="right"/>
-
 ---
 
 ### 🛠️ Tech Stack
@@ -91,25 +89,8 @@
 </div>
 
 ---
-
-### 🤝 Let's Connect!
-
-<div align="center">
-
-**Interested in backend development, Go, IoT and interesting collaborations.**
-
-<br/>
-
-<a href="https://github.com/AlinaKlishyna">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github" alt="Follow on GitHub"/>
-</a>
-
-<br/><br/>
-
 *Building. Learning. Improving. One commit at a time.* 💜
-
-<br/>
-
+  
 <img src="https://komarev.com/ghpvc/?username=AlinaKlishyna&label=Profile%20Views&color=8B5CF6&style=flat-square" alt="Profile views"/>
 
 </div>
